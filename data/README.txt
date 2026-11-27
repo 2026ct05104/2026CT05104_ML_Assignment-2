@@ -1,0 +1,1 @@
+The UCI Adult files are downloaded automatically by the notebook on first run. Internet access is required. Do not mistake test_data.csv in the project root for the full experiment test split until the notebook has been run; it is a small schema preview and will be overwritten with the exact held-out test data.
