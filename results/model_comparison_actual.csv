@@ -1,0 +1,6 @@
+Model,Accuracy,AUC,Precision,Recall,F1,MCC
+Logistic Regression,0.8082,0.908,0.566,0.8519,0.6801,0.5744
+Decision Tree,0.7984,0.8922,0.5503,0.8643,0.6724,0.5656
+K-Nearest Neighbors,0.8366,0.8764,0.6747,0.6134,0.6426,0.5381
+Gaussian Naive Bayes,0.599,0.8174,0.3672,0.9336,0.5271,0.3736
+Random Forest,0.815,0.9174,0.5757,0.8643,0.6911,0.5903
